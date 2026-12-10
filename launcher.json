@@ -1,0 +1,16 @@
+{
+  "name": "DeepSeek Harness",
+  "kind": "web",
+  "command": "powershell",
+  "args": [
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "start.ps1",
+    "--foreground",
+    "--port",
+    "3080"
+  ],
+  "url": "http://127.0.0.1:3080"
+}
